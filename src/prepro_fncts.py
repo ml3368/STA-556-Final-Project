@@ -1,3 +1,23 @@
+import pandas as pd
+import numpy as np
+
+def total_vis_check(df):
+    """Validation check to see that the total visitors in a year actually equals the sum of the visitors per month
+
+    Parameters
+    ----
+    df: pandas DataFrame
+        DataFrame of data to validate
+
+    Return
+    ----
+        Nothing unless there is an error, then an error message displays
+    """
+    data = df.copy()
+    for i in range(1, len(data)):
+        assert data.iloc[i,13] == data.iloc[i,1:13].sum(), f"Yearly total does not much monthly sum"
+
+
 def rmv_commas(df):
     """Remove commas in numbers
 
@@ -34,7 +54,6 @@ def col_to_int(df):
     cols = data.columns[1:14]
     for i in cols:
         data[i] = data[i].astype("Int64")
-        #data.iloc[:,i] = pd.to_numeric(data.iloc[:,i]).astype("Int64")
     return data
 
 
