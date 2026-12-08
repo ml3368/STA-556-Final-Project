@@ -6,7 +6,7 @@ Data: https://irma.nps.gov/Stats/SSRSReports/Park%20Specific%20Reports/Recreatio
 
 ## Overview:
 For this project, I will be using monthly visitation data from the Grand Canyon National Park. With this data, I aim to answer the question of whether July has significantly more visitors than January does, so I will be using a permutation test to test between those two months with the monthly visitation data from 1979 to 2026.
-Observations are taken in each month of each year. The measured variable is the number of visitors in that month.
+Important variables are the Year, Month, and Visitation. The unit of observation is the number of visitors (the number of visits in that month).
 
 ## Limitations:
 Some main data limitations are that there are several months with missing values (depending on when the data was grabbed) as they put in missing values for months that haven't happened yet as opposed to leaving them empty.
