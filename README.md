@@ -13,6 +13,6 @@ Some main data limitations are that there are several months with missing values
 There was also a disruption in data when covid happened, particularly in April and the following months where the visitation numbers dropped significantly (0 in April). The 0 visitation value for April 2020 was kept in this study, while the missing values were dropped.
 
 ## How to use this repo:
-pip install -r requirements.txt
-Put the raw data ("Recreation Visitors By Month.csv") in data/data_raw
-Run the preprocessing.ipynb jupyter notebook before running the analysis.ipynb jupyter notebook
+1. pip install -r requirements.txt
+2. Put the raw data ("Recreation Visitors By Month.csv") in data/data_raw
+3. Run the preprocessing.ipynb jupyter notebook before running the analysis.ipynb jupyter notebook
