@@ -26,10 +26,10 @@ def permtest(a, b, seed, n_perm = 10000):
 
     Parameters
     ----
-    a: Numpy array
-        Array of the values in group a
-    b: Numpy array
-        Array of the values in group b
+    a: Pandas Series
+        Series of the values in group a
+    b: Pandas Series
+        Series of the values in group b
     n_perm: Int
         Number of resamples to take
     seed: Int

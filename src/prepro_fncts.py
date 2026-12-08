@@ -14,8 +14,8 @@ def total_vis_check(df):
         Nothing unless there is an error, then an error message displays
     """
     data = df.copy()
-    for i in range(1, len(data)):
-        assert data.iloc[i,13] == data.iloc[i,1:13].sum(), f"Yearly total does not much monthly sum"
+    for i in range(len(data)):
+        assert data.iloc[i,13] == data.iloc[i,1:13].sum(), f"Yearly total does not match monthly sum"
 
 
 def rmv_commas(df):
